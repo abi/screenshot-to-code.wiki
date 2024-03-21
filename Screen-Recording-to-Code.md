@@ -1,7 +1,8 @@
 
 Capture a screen recording of a website or app in action and have the AI build a functional prototype for you.
 
-![google in app quick](https://github.com/abi/screenshot-to-code/assets/23818/3e77f09a-cf72-459f-b337-c28da8c51ce8)
+![google in app quick 2](https://github.com/abi/screenshot-to-code/assets/23818/97ca39c7-1fff-4466-96a8-f3108b75b817)
+
 
 > IMPORTANT: Since this is an experimental feature and each LLM call is expensive (a few dollars), I would highly recommend setting up usage limits on your Anthropic account to avoid excess charges.
 
