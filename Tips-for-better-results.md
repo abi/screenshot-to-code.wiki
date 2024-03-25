@@ -1,9 +1,9 @@
-Not getting code that resembles your screenshot enough? Try these tricks:
+Not getting code that resembles your screenshot enough? Try these tips:
 
+1. Try a different model - We support two best in-class models (GPT-4 Vision and Claude 3 Sonnet). Even though they are best in class, on some input screenshots, one model can perform significantly better than another model.
 1. Try multiple times - AI can be a bit random. Try multiple times, and one of the attempts might be a whole lot better than the others.
-2. Try a different model - We support two best in-class models (GPT-4 Vision and Claude 3 Sonnet). Even though they are best in class, on some input screenshots, one model can perform significantly better than another model.
-3. In a follow-up, tell the AI what it missed or got wrong
-4. For longer pages, one technique that works well is chopping the page up into smaller pieces, converting them individually to code and piecing them together.
+1. In a follow-up, tell the AI what it missed or got wrong
+1. For longer pages, one technique that works well is chopping the page up into smaller pieces, converting them individually to code and piecing them together.
 
 ## Which model is better?
 
