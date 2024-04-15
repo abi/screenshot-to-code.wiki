@@ -1,6 +1,6 @@
 Not getting code that resembles your screenshot enough? Try these tips:
 
-1. Try a different model - We support two best in-class models (**GPT-4 Vision** and **Claude 3 Sonnet**). Depending on the exact screenshot and design, one model can perform significantly better than another model.
+1. Try a different model - We support 3 best in-class models (**GPT-4 Turbo (Apr 2024)**, **GPT-4 Vision (Nov 2023)**, **Claude 3 Sonnet**). Depending on the exact screenshot and design, one model can perform significantly better than another model.
 <img width="357" alt="Screenshot 2024-04-04 at 4 08 03 PM" src="https://github.com/abi/screenshot-to-code/assets/23818/9f8ec878-8b46-4509-84a4-2efe4b5a031b">
 
 2. Regenerate multiple times - Use the Regenerate button to easily re-try a generation. AI can be a bit random and one generation could be a lot better than the others.
@@ -12,11 +12,15 @@ Not getting code that resembles your screenshot enough? Try these tips:
 
 ## Which model is better?
 
-Both GPT-4 Vision and Claude 3 Sonnet are tied for being the best screenshot-to-code models out there. But one model might perform significantly better than another model on certain screenshots. Here's a helpful comparison of the two:
+GPT-4 Turbo ranks slightly higher on our evaluations than GPT-4 Vision and Claude 3 Sonnet. But one model might perform significantly better than another model on certain screenshots. Here's a helpful comparison of the three:
+
+**GPT-4 Turbo**
+
+* Good at matching colors and fonts
 
 **GPT-4 Vision**
 
-* Better at matching colors and fonts
+* Good at matching colors and fonts
 
 **Claude 3 Sonnet**
 
